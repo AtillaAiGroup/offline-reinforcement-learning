@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<rect width="1200" height="675" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
+<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Offline reinforcement learning — architecture</text>
+<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">Learn from fixed logs — no environment interaction</text>
+<rect x="56.0" y="210" width="200" height="190" rx="18" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
+<text x="156.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Logged data</text>
+<text x="156.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">300 trajectories</text>
+<text x="156.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">known propensities</text>
+<text x="156.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">GridWorld · PointMass</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="262.0" y1="305" x2="270.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="278.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
+<text x="378.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Algorithms</text>
+<text x="378.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">BC · DQN · CQL</text>
+<text x="378.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">IQL · TD3+BC</text>
+<text x="378.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">manual backprop</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="484.0" y1="305" x2="492.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="500.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
+<text x="600.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Pessimism</text>
+<text x="600.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">value penalty</text>
+<text x="600.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">expectile V</text>
+<text x="600.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">behavior reg.</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="706.0" y1="305" x2="714.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="722.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
+<text x="822.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Evaluation</text>
+<text x="822.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">100 episodes</text>
+<text x="822.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">return · success</text>
+<text x="822.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">fixed seed</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="928.0" y1="305" x2="936.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="944.0" y="210" width="200" height="190" rx="18" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
+<text x="1044.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">OPE</text>
+<text x="1044.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">WIS + ESS</text>
+<text x="1044.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">FQE</text>
+<text x="1044.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">no rollouts needed</text><rect x="56" y="500" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="538" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">Unconstrained DQN degrades (2.83); CQL recovers (7.38); IQL exceeds BC (8.59)</text><text x="600" y="568" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">Toy environments by design — mechanism demonstrations, not D4RL</text>
+<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
+<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+</svg>
