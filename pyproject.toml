@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "offline-reinforcement-learning"
+version = "0.1.0"
+description = "Offline RL from scratch: BC, DQN, CQL, IQL, TD3+BC and off-policy evaluation. Zero-dependency Python."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AtillAI" }]
+keywords = ["offline-rl", "reinforcement-learning", "cql", "iql", "td3", "ope"]
+
+[project.scripts]
+offline-rl = "offline_rl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
