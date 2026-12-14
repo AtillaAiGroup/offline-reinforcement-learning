@@ -1,37 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
-<rect width="1200" height="675" fill="#FFFFFF"/>
-<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
-<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Offline reinforcement learning — architecture</text>
-<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">Learn from fixed logs — no environment interaction</text>
-<rect x="56.0" y="210" width="200" height="190" rx="18" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
-<text x="156.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Logged data</text>
-<text x="156.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">300 trajectories</text>
-<text x="156.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">known propensities</text>
-<text x="156.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">GridWorld · PointMass</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="262.0" y1="305" x2="270.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="278.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
-<text x="378.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Algorithms</text>
-<text x="378.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">BC · DQN · CQL</text>
-<text x="378.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">IQL · TD3+BC</text>
-<text x="378.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">manual backprop</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="484.0" y1="305" x2="492.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="500.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
-<text x="600.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Pessimism</text>
-<text x="600.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">value penalty</text>
-<text x="600.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">expectile V</text>
-<text x="600.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">behavior reg.</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="706.0" y1="305" x2="714.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="722.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
-<text x="822.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Evaluation</text>
-<text x="822.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">100 episodes</text>
-<text x="822.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">return · success</text>
-<text x="822.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">fixed seed</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="928.0" y1="305" x2="936.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="944.0" y="210" width="200" height="190" rx="18" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
-<text x="1044.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">OPE</text>
-<text x="1044.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">WIS + ESS</text>
-<text x="1044.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">FQE</text>
-<text x="1044.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">no rollouts needed</text><rect x="56" y="500" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="538" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">Unconstrained DQN degrades (2.83); CQL recovers (7.38); IQL exceeds BC (8.59)</text><text x="600" y="568" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">Toy environments by design — mechanism demonstrations, not D4RL</text>
-<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
-<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img">
+<title>Offline RL architecture (terminal)</title>
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000000" opacity="0.35"/></pattern><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1d4029"/></pattern></defs>
+<rect width="1200" height="700" fill="#060a07"/>
+<rect x="20.0" y="20.0" width="1160.0" height="660.0" fill="#0a100c" stroke="#24513a" stroke-width="1.6"/>
+<rect x="21.0" y="21.0" width="1158.0" height="658.0" fill="url(#dots)" stroke="none" stroke-width="1" opacity="0.5"/>
+<rect x="20.0" y="20.0" width="1160.0" height="42.0" fill="#0e1a12" stroke="none" stroke-width="1"/>
+<line x1="20.0" y1="62.0" x2="1180.0" y2="62.0" stroke="#24513a" stroke-width="1.4"/>
+<circle cx="46.0" cy="41.0" r="6.5" fill="#ff6b6b" opacity="0.9"/>
+<circle cx="70.0" cy="41.0" r="6.5" fill="#ffb000" opacity="0.9"/>
+<circle cx="94.0" cy="41.0" r="6.5" fill="#27c93f" opacity="0.9"/>
+<text x="128.0" y="47.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14.5" fill="#6f9a7d" text-anchor="start" xml:space="preserve">atillai@offline-rl: ~/offline-reinforcement-learning</text>
+<text x="1156.0" y="47.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#41604c" text-anchor="end" xml:space="preserve">bash · 120x42</text>
+<text x="44.0" y="96.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<text x="64.0" y="96.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#d9f2dd" text-anchor="start" xml:space="preserve">./pipeline --show-architecture</text>
+<text x="1156.0" y="96.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#3dff7a" text-anchor="end" xml:space="preserve">[ dry-run ]</text>
+<text x="44.0" y="122.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#6f9a7d" text-anchor="start" xml:space="preserve"># learn from fixed logs only — env.step() is never called during training</text>
+<rect x="44.0" y="152.0" width="304.0" height="372.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<rect x="58.0" y="142.0" width="196.3" height="20.0" fill="#0a100c" stroke="none" stroke-width="1"/>
+<text x="64.0" y="157.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">[ logged_dataset/ ]</text>
+<text x="64.0" y="196.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#d9f2dd" text-anchor="start" xml:space="preserve">|-- gridworld.log</text>
+<text x="64.0" y="223.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#6f9a7d" text-anchor="start" xml:space="preserve">|     5x5 · goal +10 · hazard -5</text>
+<text x="64.0" y="250.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#d9f2dd" text-anchor="start" xml:space="preserve">|-- pointmass.log</text>
+<text x="64.0" y="277.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#6f9a7d" text-anchor="start" xml:space="preserve">|     continuous 2-D control</text>
+<text x="64.0" y="304.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#d9f2dd" text-anchor="start" xml:space="preserve">|-- 300 trajectories / env</text>
+<text x="64.0" y="331.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#d9f2dd" text-anchor="start" xml:space="preserve">|-- 2,039 transitions (GW)</text>
+<text x="64.0" y="358.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#d9f2dd" text-anchor="start" xml:space="preserve">|-- propensities pi_b(a|s)</text>
+<text x="64.0" y="385.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#6f9a7d" text-anchor="start" xml:space="preserve">|     known exactly -&gt; exact WIS</text>
+<text x="64.0" y="412.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#d9f2dd" text-anchor="start" xml:space="preserve">`-- behavior policy</text>
+<text x="64.0" y="439.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#6f9a7d" text-anchor="start" xml:space="preserve">      eps-greedy / PD + noise</text>
+<line x1="64.0" y1="472.0" x2="328.0" y2="472.0" stroke="#16301f" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="64.0" y="498.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#ffb000" text-anchor="start" xml:space="preserve" font-weight="bold">[!] NO env interaction</text>
+<text x="64.0" y="522.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#ff6b6b" text-anchor="start" xml:space="preserve">    env.step() -&gt; DISABLED</text>
+<rect x="428.0" y="152.0" width="448.0" height="64.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<text x="446.0" y="179.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<text x="466.0" y="179.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15.5" fill="#22d3ee" text-anchor="start" xml:space="preserve" font-weight="bold">train --algo bc</text>
+<text x="858.0" y="179.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#6f9a7d" text-anchor="end" xml:space="preserve">[baseline]</text>
+<text x="466.0" y="203.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#d9f2dd" text-anchor="start" xml:space="preserve">L = CE(a, a_data) / MSE (continuous)</text>
+<text x="621.0" y="179.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#41604c" text-anchor="start" xml:space="preserve"># behavior cloning</text>
+<rect x="428.0" y="229.0" width="448.0" height="64.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<text x="446.0" y="256.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<text x="466.0" y="256.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15.5" fill="#ffb000" text-anchor="start" xml:space="preserve" font-weight="bold">train --algo dqn</text>
+<text x="858.0" y="256.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#ffb000" text-anchor="end" xml:space="preserve">[!] OOD risk</text>
+<text x="466.0" y="280.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#d9f2dd" text-anchor="start" xml:space="preserve">L = TD, bootstrap max_a Q(s&#x27;, a)</text>
+<text x="630.4" y="256.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#41604c" text-anchor="start" xml:space="preserve"># unconstrained</text>
+<rect x="428.0" y="306.0" width="448.0" height="64.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<text x="446.0" y="333.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<text x="466.0" y="333.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15.5" fill="#2dd4bf" text-anchor="start" xml:space="preserve" font-weight="bold">train --algo cql</text>
+<text x="858.0" y="333.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#6f9a7d" text-anchor="end" xml:space="preserve">[pessimism]</text>
+<text x="466.0" y="357.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#d9f2dd" text-anchor="start" xml:space="preserve">L = TD + alpha*(logsumexp_a Q - Q_data)</text>
+<text x="630.4" y="333.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#41604c" text-anchor="start" xml:space="preserve"># conservative Q</text>
+<rect x="428.0" y="383.0" width="448.0" height="64.0" fill="#0b130d" stroke="#3dff7a" stroke-width="2"/>
+<text x="446.0" y="410.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<text x="466.0" y="410.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15.5" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">train --algo iql</text>
+<text x="858.0" y="410.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#6f9a7d" text-anchor="end" xml:space="preserve">[best: 8.59]</text>
+<text x="466.0" y="434.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#d9f2dd" text-anchor="start" xml:space="preserve">expectile V (tau=0.8) + AWR (beta=3)</text>
+<text x="630.4" y="410.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#41604c" text-anchor="start" xml:space="preserve"># implicit Q</text>
+<rect x="428.0" y="460.0" width="448.0" height="64.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<text x="446.0" y="487.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<text x="466.0" y="487.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15.5" fill="#22d3ee" text-anchor="start" xml:space="preserve" font-weight="bold">train --algo td3+bc</text>
+<text x="858.0" y="487.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#6f9a7d" text-anchor="end" xml:space="preserve">[continuous]</text>
+<text x="466.0" y="511.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#d9f2dd" text-anchor="start" xml:space="preserve">L = -lambda*Q + MSE(a, a_data)</text>
+<text x="658.6" y="487.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#41604c" text-anchor="start" xml:space="preserve"># twin Q</text>
+<line x1="348.0" y1="338.0" x2="390.0" y2="338.0" stroke="#27c93f" stroke-width="1.8"/>
+<line x1="390.0" y1="184.0" x2="390.0" y2="492.0" stroke="#27c93f" stroke-width="1.8"/>
+<circle cx="390.0" cy="184.0" r="3.5" fill="#3dff7a"/>
+<line x1="390.0" y1="184.0" x2="417.0" y2="184.0" stroke="#27c93f" stroke-width="1.6"/>
+<path d="M416.0,179.5 L424.0,184.0 L416.0,188.5" fill="none" stroke="#27c93f" stroke-width="1.6"/>
+<circle cx="390.0" cy="261.0" r="3.5" fill="#3dff7a"/>
+<line x1="390.0" y1="261.0" x2="417.0" y2="261.0" stroke="#27c93f" stroke-width="1.6"/>
+<path d="M416.0,256.5 L424.0,261.0 L416.0,265.5" fill="none" stroke="#27c93f" stroke-width="1.6"/>
+<circle cx="390.0" cy="338.0" r="3.5" fill="#3dff7a"/>
+<line x1="390.0" y1="338.0" x2="417.0" y2="338.0" stroke="#27c93f" stroke-width="1.6"/>
+<path d="M416.0,333.5 L424.0,338.0 L416.0,342.5" fill="none" stroke="#27c93f" stroke-width="1.6"/>
+<circle cx="390.0" cy="415.0" r="3.5" fill="#3dff7a"/>
+<line x1="390.0" y1="415.0" x2="417.0" y2="415.0" stroke="#27c93f" stroke-width="1.6"/>
+<path d="M416.0,410.5 L424.0,415.0 L416.0,419.5" fill="none" stroke="#27c93f" stroke-width="1.6"/>
+<circle cx="390.0" cy="492.0" r="3.5" fill="#3dff7a"/>
+<line x1="390.0" y1="492.0" x2="417.0" y2="492.0" stroke="#27c93f" stroke-width="1.6"/>
+<path d="M416.0,487.5 L424.0,492.0 L416.0,496.5" fill="none" stroke="#27c93f" stroke-width="1.6"/>
+<rect x="350.0" y="312.0" width="46.0" height="18.0" fill="#0a100c" stroke="none" stroke-width="1"/>
+<text x="373.0" y="326.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">train</text>
+<line x1="902.0" y1="184.0" x2="902.0" y2="492.0" stroke="#22d3ee" stroke-width="1.6"/>
+<line x1="876.0" y1="184.0" x2="902.0" y2="184.0" stroke="#22d3ee" stroke-width="1.4"/>
+<circle cx="902.0" cy="184.0" r="3.5" fill="#22d3ee"/>
+<line x1="876.0" y1="261.0" x2="902.0" y2="261.0" stroke="#22d3ee" stroke-width="1.4"/>
+<circle cx="902.0" cy="261.0" r="3.5" fill="#22d3ee"/>
+<line x1="876.0" y1="338.0" x2="902.0" y2="338.0" stroke="#22d3ee" stroke-width="1.4"/>
+<circle cx="902.0" cy="338.0" r="3.5" fill="#22d3ee"/>
+<line x1="876.0" y1="415.0" x2="902.0" y2="415.0" stroke="#22d3ee" stroke-width="1.4"/>
+<circle cx="902.0" cy="415.0" r="3.5" fill="#22d3ee"/>
+<line x1="876.0" y1="492.0" x2="902.0" y2="492.0" stroke="#22d3ee" stroke-width="1.4"/>
+<circle cx="902.0" cy="492.0" r="3.5" fill="#22d3ee"/>
+<line x1="902.0" y1="226.0" x2="917.0" y2="226.0" stroke="#22d3ee" stroke-width="1.8"/>
+<path d="M916.0,221.5 L924.0,226.0 L916.0,230.5" fill="none" stroke="#22d3ee" stroke-width="1.8"/>
+<text x="913.0" y="214.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">pi</text>
+<rect x="928.0" y="152.0" width="228.0" height="178.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<rect x="942.0" y="142.0" width="128.4" height="20.0" fill="#0a100c" stroke="none" stroke-width="1"/>
+<text x="948.0" y="157.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#22d3ee" text-anchor="start" xml:space="preserve" font-weight="bold">[ pi_theta ]</text>
+<text x="948.0" y="188.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#d9f2dd" text-anchor="start" xml:space="preserve">extracted policy</text>
+<text x="948.0" y="212.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#6f9a7d" text-anchor="start" xml:space="preserve">eps-soft, eps=0.1</text>
+<text x="952.0" y="244.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="976.0" y="244.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1000.0" y="244.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1024.0" y="244.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1048.0" y="244.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">G</text>
+<text x="952.0" y="263.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="976.0" y="263.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#ff6b6b" text-anchor="start" xml:space="preserve">#</text>
+<text x="1000.0" y="263.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1024.0" y="263.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1048.0" y="263.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="952.0" y="282.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="976.0" y="282.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1000.0" y="282.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1024.0" y="282.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#ff6b6b" text-anchor="start" xml:space="preserve">#</text>
+<text x="1048.0" y="282.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="952.0" y="301.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="976.0" y="301.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1000.0" y="301.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1024.0" y="301.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1048.0" y="301.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="952.0" y="320.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#ffb000" text-anchor="start" xml:space="preserve" font-weight="bold">S</text>
+<text x="976.0" y="320.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1000.0" y="320.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1024.0" y="320.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1048.0" y="320.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">.</text>
+<text x="1074.0" y="282.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#6f9a7d" text-anchor="start" xml:space="preserve">G = goal</text>
+<text x="1074.0" y="304.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#6f9a7d" text-anchor="start" xml:space="preserve"># = hazard</text>
+<line x1="1042.0" y1="330.0" x2="1042.0" y2="362.0" stroke="#ffb000" stroke-width="1.8"/>
+<path d="M1037.5,354 L1042,364 L1046.5,354" fill="none" stroke="#ffb000" stroke-width="1.8"/>
+<text x="1054.0" y="352.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#6f9a7d" text-anchor="start" xml:space="preserve">evaluate offline</text>
+<rect x="928.0" y="368.0" width="228.0" height="156.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<rect x="942.0" y="358.0" width="79.9" height="20.0" fill="#0a100c" stroke="none" stroke-width="1"/>
+<text x="948.0" y="373.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#ffb000" text-anchor="start" xml:space="preserve" font-weight="bold">[ OPE ]</text>
+<text x="948.0" y="406.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#ffb000" text-anchor="start" xml:space="preserve" font-weight="bold">WIS</text>
+<text x="1004.0" y="406.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#d9f2dd" text-anchor="start" xml:space="preserve">= 5.76</text>
+<text x="948.0" y="436.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#22d3ee" text-anchor="start" xml:space="preserve" font-weight="bold">FQE</text>
+<text x="1004.0" y="436.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#d9f2dd" text-anchor="start" xml:space="preserve">= 7.48</text>
+<text x="948.0" y="466.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">MC </text>
+<text x="1004.0" y="466.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#d9f2dd" text-anchor="start" xml:space="preserve">= 8.23</text>
+<text x="1072.0" y="466.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="11.5" fill="#6f9a7d" text-anchor="start" xml:space="preserve"># rollout</text>
+<text x="948.0" y="498.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#6f9a7d" text-anchor="start" xml:space="preserve">ESS 89.4 / 300 traj.</text>
+<text x="948.0" y="518.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#ffb000" text-anchor="start" xml:space="preserve">both conservative</text>
+<rect x="44.0" y="548.0" width="1112.0" height="84.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<text x="64.0" y="580.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<text x="84.0" y="580.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#d9f2dd" text-anchor="start" xml:space="preserve">PYTHONPATH=src python -m offline_rl benchmark</text>
+<text x="64.0" y="608.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#6f9a7d" text-anchor="start" xml:space="preserve"># pure python · manual backprop · Adam · zero dependencies · every gradient inspectable</text>
+<rect x="66.0" y="642.0" width="11.0" height="18.0" fill="#3dff7a" stroke="none" stroke-width="1"/>
+<text x="44.0" y="660.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<rect x="21.0" y="21.0" width="1158.0" height="658.0" fill="url(#scan)" stroke="none" stroke-width="1" opacity="0.5"/>
 </svg>

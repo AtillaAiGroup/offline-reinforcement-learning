@@ -1,47 +1,194 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
-<rect width="1200" height="675" fill="#FFFFFF"/>
-<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
-<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Offline RL — measured returns</text>
-<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">300 logged trajectories per env · 100 eval episodes · seed 123</text>
-<text x="300" y="140" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">GridWorld return</text>
-<text x="900" y="140" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">PointMass return</text>
-<line x1="210.0" y1="157" x2="210.0" y2="447" stroke="#E5E7EB"/><text x="210.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">-4.00</text>
-<line x1="272.0" y1="157" x2="272.0" y2="447" stroke="#E5E7EB"/><text x="272.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">-1.20</text>
-<line x1="334.0" y1="157" x2="334.0" y2="447" stroke="#E5E7EB"/><text x="334.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">1.60</text>
-<line x1="396.0" y1="157" x2="396.0" y2="447" stroke="#E5E7EB"/><text x="396.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">4.40</text>
-<line x1="458.0" y1="157" x2="458.0" y2="447" stroke="#E5E7EB"/><text x="458.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">7.20</text>
-<line x1="520.0" y1="157" x2="520.0" y2="447" stroke="#E5E7EB"/><text x="520.0" y="473" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">10.00</text>
-<text x="192" y="199" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Random</text>
-<rect x="245.2" y="175" width="53.4" height="30" rx="7" fill="#D1D5DB"/>
-<text x="235.2" y="197" text-anchor="end" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">-2.41</text>
-<text x="192" y="257" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">BC</text>
-<rect x="298.6" y="233" width="186.9" height="30" rx="7" fill="#FDBA74"/>
-<text x="495.5" y="255" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">8.44</text>
-<text x="192" y="315" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">DQN</text>
-<rect x="298.6" y="291" width="62.7" height="30" rx="7" fill="#FCA5A5"/>
-<text x="371.2" y="313" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">2.83</text>
-<text x="192" y="373" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">CQL</text>
-<rect x="298.6" y="349" width="163.4" height="30" rx="7" fill="#FDBA74"/>
-<text x="472.0" y="371" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">7.38</text>
-<text x="192" y="431" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">IQL</text>
-<rect x="298.6" y="407" width="190.2" height="30" rx="7" fill="#EA580C"/>
-<text x="498.8" y="429" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">8.59</text>
-<line x1="790.0" y1="157" x2="790.0" y2="331" stroke="#E5E7EB"/><text x="790.0" y="357" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">-110.00</text>
-<line x1="848.0" y1="157" x2="848.0" y2="331" stroke="#E5E7EB"/><text x="848.0" y="357" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">-89.27</text>
-<line x1="906.0" y1="157" x2="906.0" y2="331" stroke="#E5E7EB"/><text x="906.0" y="357" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">-68.54</text>
-<line x1="964.0" y1="157" x2="964.0" y2="331" stroke="#E5E7EB"/><text x="964.0" y="357" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">-47.81</text>
-<line x1="1022.0" y1="157" x2="1022.0" y2="331" stroke="#E5E7EB"/><text x="1022.0" y="357" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">-27.08</text>
-<line x1="1080.0" y1="157" x2="1080.0" y2="331" stroke="#E5E7EB"/><text x="1080.0" y="357" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">-6.35</text>
-<text x="772" y="199" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Random</text>
-<rect x="824.2" y="175" width="273.5" height="30" rx="7" fill="#D1D5DB"/>
-<text x="814.2" y="197" text-anchor="end" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">-97.76</text>
-<text x="772" y="257" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">BC</text>
-<rect x="1082.3" y="233" width="15.4" height="30" rx="7" fill="#EA580C"/>
-<text x="1072.3" y="255" text-anchor="end" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">-5.52</text>
-<text x="772" y="315" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">TD3+BC</text>
-<rect x="1079.9" y="291" width="17.9" height="30" rx="7" fill="#FDBA74"/>
-<text x="1069.9" y="313" text-anchor="end" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">-6.40</text>
-<rect x="56" y="500" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="538" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">IQL best on GridWorld: return 8.59 · success 0.93 · BC 8.44 / 0.92</text><text x="600" y="568" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">OPE of IQL: WIS 5.76 (ESS 89.4/300) · FQE 7.48 · rollout 8.23</text>
-<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
-<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img">
+<title>Offline RL benchmark results (terminal)</title>
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000000" opacity="0.35"/></pattern><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1d4029"/></pattern></defs>
+<rect width="1200" height="780" fill="#060a07"/>
+<rect x="20.0" y="20.0" width="1160.0" height="740.0" fill="#0a100c" stroke="#24513a" stroke-width="1.6"/>
+<rect x="21.0" y="21.0" width="1158.0" height="738.0" fill="url(#dots)" stroke="none" stroke-width="1" opacity="0.5"/>
+<rect x="20.0" y="20.0" width="1160.0" height="42.0" fill="#0e1a12" stroke="none" stroke-width="1"/>
+<line x1="20.0" y1="62.0" x2="1180.0" y2="62.0" stroke="#24513a" stroke-width="1.4"/>
+<circle cx="46.0" cy="41.0" r="6.5" fill="#ff6b6b" opacity="0.9"/>
+<circle cx="70.0" cy="41.0" r="6.5" fill="#ffb000" opacity="0.9"/>
+<circle cx="94.0" cy="41.0" r="6.5" fill="#27c93f" opacity="0.9"/>
+<text x="128.0" y="47.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14.5" fill="#6f9a7d" text-anchor="start" xml:space="preserve">atillai@offline-rl: ~/offline-reinforcement-learning</text>
+<text x="1156.0" y="47.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#41604c" text-anchor="end" xml:space="preserve">bash · 120x42</text>
+<text x="44.0" y="96.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<text x="64.0" y="96.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#d9f2dd" text-anchor="start" xml:space="preserve">./benchmark --seed 123 --episodes 100</text>
+<text x="1156.0" y="96.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#3dff7a" text-anchor="end" xml:space="preserve">[ exit 0 ]</text>
+<text x="44.0" y="122.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#6f9a7d" text-anchor="start" xml:space="preserve"># 300 logged trajectories / env · undiscounted return · whiskers = ±1 std</text>
+<rect x="44.0" y="152.0" width="724.0" height="418.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<rect x="58.0" y="142.0" width="176.9" height="20.0" fill="#0a100c" stroke="none" stroke-width="1"/>
+<text x="64.0" y="157.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">[ GRIDWORLD 5x5 ]</text>
+<rect x="478.5" y="142.0" width="275.5" height="20.0" fill="#0a100c" stroke="none" stroke-width="1"/>
+<text x="748.0" y="157.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#ffb000" text-anchor="end" xml:space="preserve" font-weight="bold">goal +10 · hazard -5 · slip 0.1</text>
+<text x="64.0" y="186.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#41604c" text-anchor="start" xml:space="preserve" font-weight="bold">METHOD</text>
+<text x="376.0" y="186.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#41604c" text-anchor="middle" xml:space="preserve" font-weight="bold">MEAN RETURN</text>
+<text x="572.0" y="186.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#41604c" text-anchor="start" xml:space="preserve" font-weight="bold">MEAN ± STD</text>
+<text x="748.0" y="186.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#41604c" text-anchor="end" xml:space="preserve" font-weight="bold">SUCC</text>
+<line x1="200.0" y1="198.0" x2="200.0" y2="512.0" stroke="#16301f" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="200.0" y="534.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">-10</text>
+<line x1="276.5" y1="198.0" x2="276.5" y2="512.0" stroke="#16301f" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="276.5" y="534.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">-5</text>
+<line x1="353.0" y1="198.0" x2="353.0" y2="512.0" stroke="#ffb000" stroke-width="1.4" stroke-dasharray="5 5"/>
+<text x="353.0" y="534.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#ffb000" text-anchor="middle" xml:space="preserve">0</text>
+<line x1="429.6" y1="198.0" x2="429.6" y2="512.0" stroke="#16301f" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="429.6" y="534.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">5</text>
+<line x1="506.1" y1="198.0" x2="506.1" y2="512.0" stroke="#16301f" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="506.1" y="534.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">10</text>
+<text x="361.0" y="210.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#ffb000" text-anchor="start" xml:space="preserve">0</text>
+<text x="64.0" y="237.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">&gt;</text>
+<text x="84.0" y="237.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#ff6b6b" text-anchor="start" xml:space="preserve">Random</text>
+<rect x="316.2" y="219.0" width="9.0" height="26.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="328.2" y="219.0" width="9.0" height="26.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="340.2" y="219.0" width="9.0" height="26.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<line x1="212.1" y1="232.0" x2="420.2" y2="232.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="212.1" y1="225.0" x2="212.1" y2="239.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="420.2" y1="225.0" x2="420.2" y2="239.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<text x="572.0" y="237.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#d9f2dd" text-anchor="start" xml:space="preserve"> -2.41 ± 6.80</text>
+<text x="748.0" y="237.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#ff6b6b" text-anchor="end" xml:space="preserve">[0.27]</text>
+<text x="64.0" y="299.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">&gt;</text>
+<text x="84.0" y="299.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#22d3ee" text-anchor="start" xml:space="preserve" font-weight="bold">BC</text>
+<rect x="353.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="365.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="377.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="389.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="401.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="413.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="425.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="437.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="449.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="461.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="473.0" y="281.0" width="9.0" height="26.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<line x1="421.0" y1="294.0" x2="543.4" y2="294.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="421.0" y1="287.0" x2="421.0" y2="301.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="543.4" y1="287.0" x2="543.4" y2="301.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<text x="572.0" y="299.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#d9f2dd" text-anchor="start" xml:space="preserve" font-weight="bold">  8.44 ± 4.00</text>
+<text x="748.0" y="299.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="end" xml:space="preserve" font-weight="bold">[0.92]</text>
+<text x="64.0" y="361.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">&gt;</text>
+<text x="84.0" y="361.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#ffb000" text-anchor="start" xml:space="preserve">DQN !</text>
+<rect x="353.0" y="343.0" width="9.0" height="26.0" fill="#ffb000" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="365.0" y="343.0" width="9.0" height="26.0" fill="#ffb000" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="377.0" y="343.0" width="9.0" height="26.0" fill="#ffb000" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="389.0" y="343.0" width="7.3" height="26.0" fill="#ffb000" stroke="none" stroke-width="1" opacity="0.92"/>
+<line x1="285.7" y1="356.0" x2="507.0" y2="356.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="285.7" y1="349.0" x2="285.7" y2="363.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="507.0" y1="349.0" x2="507.0" y2="363.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<text x="572.0" y="361.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#d9f2dd" text-anchor="start" xml:space="preserve">  2.83 ± 7.23</text>
+<text x="748.0" y="361.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#ffb000" text-anchor="end" xml:space="preserve">[0.56]</text>
+<text x="64.0" y="423.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">&gt;</text>
+<text x="84.0" y="423.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#2dd4bf" text-anchor="start" xml:space="preserve">CQL</text>
+<rect x="353.0" y="405.0" width="9.0" height="26.0" fill="#2dd4bf" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="365.0" y="405.0" width="9.0" height="26.0" fill="#2dd4bf" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="377.0" y="405.0" width="9.0" height="26.0" fill="#2dd4bf" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="389.0" y="405.0" width="9.0" height="26.0" fill="#2dd4bf" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="401.0" y="405.0" width="9.0" height="26.0" fill="#2dd4bf" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="413.0" y="405.0" width="9.0" height="26.0" fill="#2dd4bf" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="425.0" y="405.0" width="9.0" height="26.0" fill="#2dd4bf" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="437.0" y="405.0" width="9.0" height="26.0" fill="#2dd4bf" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="449.0" y="405.0" width="9.0" height="26.0" fill="#2dd4bf" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="461.0" y="405.0" width="4.9" height="26.0" fill="#2dd4bf" stroke="none" stroke-width="1" opacity="0.92"/>
+<line x1="384.9" y1="418.0" x2="547.1" y2="418.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="384.9" y1="411.0" x2="384.9" y2="425.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="547.1" y1="411.0" x2="547.1" y2="425.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<text x="572.0" y="423.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#d9f2dd" text-anchor="start" xml:space="preserve">  7.38 ± 5.30</text>
+<text x="748.0" y="423.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#22d3ee" text-anchor="end" xml:space="preserve">[0.85]</text>
+<text x="64.0" y="485.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#41604c" text-anchor="start" xml:space="preserve">&gt;</text>
+<text x="84.0" y="485.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">IQL</text>
+<rect x="353.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="365.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="377.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="389.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="401.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="413.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="425.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="437.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="449.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="461.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="473.0" y="467.0" width="9.0" height="26.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<line x1="427.0" y1="480.0" x2="542.1" y2="480.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="427.0" y1="473.0" x2="427.0" y2="487.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="542.1" y1="473.0" x2="542.1" y2="487.0" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<text x="572.0" y="485.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#d9f2dd" text-anchor="start" xml:space="preserve" font-weight="bold">  8.59 ± 3.76</text>
+<text x="748.0" y="485.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="end" xml:space="preserve" font-weight="bold">[0.93]</text>
+<text x="64.0" y="556.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13" fill="#ffb000" text-anchor="start" xml:space="preserve"># ! DQN = offline, unconstrained -&gt; OOD overestimation</text>
+<rect x="792.0" y="152.0" width="364.0" height="202.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<rect x="806.0" y="142.0" width="176.9" height="20.0" fill="#0a100c" stroke="none" stroke-width="1"/>
+<text x="812.0" y="157.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#22d3ee" text-anchor="start" xml:space="preserve" font-weight="bold">[ POINTMASS 2-D ]</text>
+<rect x="1045.0" y="142.0" width="97.0" height="20.0" fill="#0a100c" stroke="none" stroke-width="1"/>
+<text x="1136.0" y="157.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#ffb000" text-anchor="end" xml:space="preserve" font-weight="bold">own scale!</text>
+<text x="812.0" y="182.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#6f9a7d" text-anchor="start" xml:space="preserve"># continuous control · gamma=0.97</text>
+<line x1="881.4" y1="196.0" x2="881.4" y2="318.0" stroke="#16301f" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="881.4" y="338.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">-100</text>
+<line x1="997.1" y1="196.0" x2="997.1" y2="318.0" stroke="#16301f" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="997.1" y="338.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">-50</text>
+<line x1="1112.9" y1="196.0" x2="1112.9" y2="318.0" stroke="#ffb000" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="1112.9" y="338.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#ffb000" text-anchor="middle" xml:space="preserve">0</text>
+<text x="812.0" y="208.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14.5" fill="#ff6b6b" text-anchor="start" xml:space="preserve">Random</text>
+<text x="1136.0" y="208.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#d9f2dd" text-anchor="end" xml:space="preserve">-97.76 ± 28.79  [0.04]</text>
+<rect x="886.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="898.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="910.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="922.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="934.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="946.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="958.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="970.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="982.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="994.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="1006.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="1018.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="1030.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="1042.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="1054.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="1066.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="1078.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="1090.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<rect x="1102.6" y="215.0" width="9.0" height="13.0" fill="#ff6b6b" stroke="none" stroke-width="1" opacity="0.92"/>
+<line x1="820.0" y1="221.5" x2="953.2" y2="221.5" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="820.0" y1="214.5" x2="820.0" y2="228.5" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="953.2" y1="214.5" x2="953.2" y2="228.5" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<text x="812.0" y="250.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14.5" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">BC</text>
+<text x="1136.0" y="250.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#d9f2dd" text-anchor="end" xml:space="preserve" font-weight="bold">-5.52 ± 2.58  [1.00]</text>
+<rect x="1100.1" y="257.0" width="9.0" height="13.0" fill="#3dff7a" stroke="none" stroke-width="1" opacity="0.92"/>
+<line x1="1094.1" y1="263.5" x2="1106.1" y2="263.5" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="1094.1" y1="256.5" x2="1094.1" y2="270.5" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="1106.1" y1="256.5" x2="1106.1" y2="270.5" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<text x="812.0" y="292.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14.5" fill="#22d3ee" text-anchor="start" xml:space="preserve">TD3+BC</text>
+<text x="1136.0" y="292.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#d9f2dd" text-anchor="end" xml:space="preserve">-6.40 ± 3.43  [0.96]</text>
+<rect x="1098.0" y="299.0" width="9.0" height="13.0" fill="#22d3ee" stroke="none" stroke-width="1" opacity="0.92"/>
+<line x1="1090.1" y1="305.5" x2="1106.0" y2="305.5" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="1090.1" y1="298.5" x2="1090.1" y2="312.5" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<line x1="1106.0" y1="298.5" x2="1106.0" y2="312.5" stroke="#d9f2dd" stroke-width="1.6" opacity="0.85"/>
+<rect x="792.0" y="378.0" width="364.0" height="192.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<rect x="806.0" y="368.0" width="206.0" height="20.0" fill="#0a100c" stroke="none" stroke-width="1"/>
+<text x="812.0" y="383.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#ffb000" text-anchor="start" xml:space="preserve" font-weight="bold">[ OPE · IQL POLICY ]</text>
+<text x="812.0" y="408.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12.5" fill="#6f9a7d" text-anchor="start" xml:space="preserve"># eps-soft eps=0.1 · discounted estimates</text>
+<line x1="884.0" y1="424.0" x2="884.0" y2="516.0" stroke="#16301f" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="884.0" y="536.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">0</text>
+<line x1="1004.0" y1="424.0" x2="1004.0" y2="516.0" stroke="#16301f" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="1004.0" y="536.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">5</text>
+<line x1="1124.0" y1="424.0" x2="1124.0" y2="516.0" stroke="#16301f" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="1124.0" y="536.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#6f9a7d" text-anchor="middle" xml:space="preserve">10</text>
+<text x="812.0" y="445.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#ffb000" text-anchor="start" xml:space="preserve" font-weight="bold">WIS</text>
+<line x1="884.0" y1="440.0" x2="1124.0" y2="440.0" stroke="#41604c" stroke-width="1.4" stroke-dasharray="2 4"/>
+<path d="M1022.2,431.0 L1031.2,440.0 L1022.2,449.0 L1013.2,440.0 Z" fill="#ffb000"/>
+<text x="1022.2" y="426.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#ffb000" text-anchor="middle" xml:space="preserve" font-weight="bold">5.76</text>
+<text x="812.0" y="479.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#22d3ee" text-anchor="start" xml:space="preserve" font-weight="bold">FQE</text>
+<line x1="884.0" y1="474.0" x2="1124.0" y2="474.0" stroke="#41604c" stroke-width="1.4" stroke-dasharray="2 4"/>
+<path d="M1063.5,465.0 L1072.5,474.0 L1063.5,483.0 L1054.5,474.0 Z" fill="#22d3ee"/>
+<text x="1063.5" y="460.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#22d3ee" text-anchor="middle" xml:space="preserve" font-weight="bold">7.48</text>
+<text x="812.0" y="513.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">MC</text>
+<line x1="884.0" y1="508.0" x2="1124.0" y2="508.0" stroke="#41604c" stroke-width="1.4" stroke-dasharray="2 4"/>
+<path d="M1081.5,499.0 L1090.5,508.0 L1081.5,517.0 L1072.5,508.0 Z" fill="#3dff7a"/>
+<text x="1081.5" y="534.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#3dff7a" text-anchor="middle" xml:space="preserve" font-weight="bold">8.23</text>
+<text x="812.0" y="558.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="12" fill="#6f9a7d" text-anchor="start" xml:space="preserve"># ESS 89.4/300 · MC undiscounted, for scale</text>
+<rect x="44.0" y="592.0" width="1112.0" height="92.0" fill="#0b130d" stroke="#24513a" stroke-width="1.4"/>
+<text x="64.0" y="622.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<text x="84.0" y="622.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15" fill="#d9f2dd" text-anchor="start" xml:space="preserve">grep verdict results.txt</text>
+<text x="64.0" y="650.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="15.5" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">&gt; IQL 8.59 &gt;= BC 8.44 &gt; CQL 7.38 &gt;&gt; DQN 2.83   </text>
+<text x="519.7" y="650.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="14" fill="#6f9a7d" text-anchor="start" xml:space="preserve"># pessimism / in-sample learning fixes the gap</text>
+<text x="64.0" y="674.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="13.5" fill="#6f9a7d" text-anchor="start" xml:space="preserve"># honest: BC is strong (behavior near-expert) · TD3+BC does not beat BC · toy envs, not D4RL</text>
+<text x="44.0" y="724.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#3dff7a" text-anchor="start" xml:space="preserve" font-weight="bold">$</text>
+<text x="64.0" y="724.0" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,'Courier New',monospace" font-size="16" fill="#d9f2dd" text-anchor="start" xml:space="preserve"></text>
+<rect x="66.0" y="710.0" width="11.0" height="18.0" fill="#3dff7a" stroke="none" stroke-width="1"/>
+<rect x="21.0" y="21.0" width="1158.0" height="738.0" fill="url(#scan)" stroke="none" stroke-width="1" opacity="0.5"/>
 </svg>
